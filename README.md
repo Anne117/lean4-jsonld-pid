@@ -1,5 +1,8 @@
 # Lean 4 + JSON-LD + P&ID
 
+[![ci](https://github.com/Anne117/lean4-jsonld-pid/actions/workflows/ci.yml/badge.svg)](https://github.com/Anne117/lean4-jsonld-pid/actions/workflows/ci.yml)
+[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 Turn a piping and instrumentation diagram into a **semantic graph** and a **machine-checked proof** that its structure is consistent.
 
 ```
@@ -120,6 +123,10 @@ tests/                   pytest suite
 * Structural only: no process simulation, no interlock logic, no geometry.
 * `decide` is exponential in the worst case; for thousands of nodes use `native_decide` or a bounded checker.
 * CSV is a transport format — do not encode semantics in column names beyond the documented four.
+
+## Кратко по-русски
+
+Проверяет структурную целостность схемы P&ID: дубли тегов, висячие связи, петли и полноту контуров. Схема описывается в JSON-LD, инварианты доказываются в Lean 4.
 
 ## License
 
