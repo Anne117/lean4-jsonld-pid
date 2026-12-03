@@ -1,0 +1,18 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "pid": "https://example.org/pid#",
+    "schema": "https://schema.org/",
+    "tag": "pid:tag",
+    "kind": "pid:kind",
+    "from": { "@id": "pid:from", "@type": "@id" },
+    "to": { "@id": "pid:to", "@type": "@id" },
+    "Instrument": "pid:Instrument",
+    "Controller": "pid:Controller",
+    "Valve": "pid:Valve",
+    "Pump": "pid:Pump",
+    "Pipe": "pid:Pipe",
+    "Equipment": "pid:Equipment",
+    "Connection": "pid:Connection"
+  }
+}

@@ -1,0 +1,9 @@
+name = "pid"
+version = "0.1.0"
+defaultTargets = ["PidData"]
+
+[[lean_lib]]
+name = "PidInvariants"
+
+[[lean_lib]]
+name = "PidData"
